@@ -91,14 +91,14 @@
 <header>
   <div class="app">Pass The Phone: Fun Prompts</div>
   <h1>Privacy Policy</h1>
-  <p>Last updated <time datetime="2026-12-05">December 5, 2026</time></p>
+  <p>Last updated <time datetime="2026-12-12">December 12, 2026</time></p>
 </header>
 <main>
   <section class="card glance" aria-labelledby="summary">
     <h2 id="summary">At a glance</h2>
     <ul>
       <li><span class="check" aria-hidden="true">✓</span><span>You can play without creating an app account.</span></li>
-      <li><span class="check" aria-hidden="true">✓</span><span>Game prompts are bundled with the app. The app does not record or upload what players say.</span></li>
+      <li><span class="check" aria-hidden="true">✓</span><span>Player nicknames, custom prompts, and saved round progress stay on your device.</span></li>
       <li><span class="check" aria-hidden="true">✓</span><span>Google Analytics for Firebase processes app usage and subscription event data.</span></li>
       <li><span class="check" aria-hidden="true">✓</span><span>Apple handles subscription billing, renewals and refunds.</span></li>
     </ul>
@@ -111,8 +111,14 @@
 
   <section class="card" aria-labelledby="device">
     <h2 id="device"><span class="n" aria-hidden="true">2.</span>Gameplay and settings on your device</h2>
-    <p>The App stores your selected language, introductory setup status, music and vibration preferences, daily streak, free-round usage for each game, and a history of game prompts shown on the device. These records support gameplay, preserve preferences and help avoid repeating prompts. The local prompt history is separate from analytics about the category or mode opened.</p>
-    <p>Players respond in person. The App does not ask for player names, save their answers, or request access to the camera, microphone, photo library, contacts or Location Services. A prompt may suggest taking a photo, but the App does not take or upload the photo.</p>
+    <p>The App stores your selected language, introductory setup status, music, vibration and voice announcement preferences, whether you mix in custom prompts, your daily streak, free-round usage for each game, and a history of prompts shown. These records preserve preferences and help avoid repeating prompts.</p>
+    <ul>
+      <li><strong>Player nicknames.</strong> Play by Name and Five Fingers save the most recent roster so you can reuse it when setting up another round.</li>
+      <li><strong>Custom prompts.</strong> Prompts you write in <strong>Group prompts</strong> are stored in separate lists for Pass The Phone and Never Have I Ever. You can mix them into a round.</li>
+      <li><strong>Saved rounds.</strong> To let you resume an unfinished game, the App saves the round&rsquo;s prompts and your place in the round. Where applicable, it also saves the roster, handoff choices in Play by Name, and each player&rsquo;s remaining fingers in Five Fingers.</li>
+    </ul>
+    <p>The App uses nicknames, custom prompt text, and saved round progress locally. The usage and subscription events sent to Firebase Analytics are described in section 3.</p>
+    <p>Optional voice announcements use iOS text-to-speech to read prompts or announce turns and results. The App does not record players&rsquo; voices or request access to the camera, microphone, photo library, contacts or Location Services. A prompt may suggest taking a photo, but the App does not take or upload the photo.</p>
     <p>If you allow notifications, the App schedules game reminders on your device using iOS. You can manage or turn off reminders in the device&rsquo;s notification settings.</p>
   </section>
 
@@ -144,7 +150,9 @@
   <section class="card" aria-labelledby="retention">
     <h2 id="retention"><span class="n" aria-hidden="true">6.</span>Retention and deletion</h2>
     <ul>
-      <li><strong>On-device information</strong> remains until you delete the App or the operating system clears its data. Device backups may retain copies according to your Apple settings.</li>
+      <li><strong>Custom prompts.</strong> To remove a prompt from your list, open it in <strong>Group prompts</strong> and choose <strong>Delete</strong>. A copy can remain in a saved round that already includes it until you finish, discard or replace that round. Local prompt history may retain the prompt&rsquo;s identifier to help avoid repeats.</li>
+      <li><strong>Saved rounds and nicknames.</strong> To remove a saved round, resume it and choose <strong>Discard round</strong> when leaving. Finishing the round or replacing it with a new one also clears its saved progress. To replace the saved roster, edit the nicknames and start a new Play by Name or Five Fingers round. Other saved rounds keep their original roster until cleared.</li>
+      <li><strong>Other on-device information.</strong> Deleting the App clears its local data. Device backups may retain copies according to your Apple settings.</li>
       <li><strong>Analytics events and identifiers</strong> are kept under the <a href="https://support.google.com/analytics/answer/7667196?hl=en">Google Analytics property retention settings</a>. Aggregate reports that do not identify an individual may be retained longer. When we can locate an analytics record for a valid deletion request, we use the available Google Analytics deletion tools.</li>
       <li><strong>Support correspondence</strong> is kept as long as reasonably needed to resolve the request or meet legal obligations. Apple manages retention of its own billing and platform records.</li>
     </ul>
